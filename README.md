@@ -48,9 +48,7 @@ The frontend proxies all `/api/*` calls to the Flask backend running on `localho
 
 ```bash
 cd backend
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
+uv sync
 ```
 
 Create `backend/../.env` (at the repo root):
@@ -65,7 +63,7 @@ ZEP_API_KEY=your_zep_cloud_api_key
 Start the backend:
 
 ```bash
-python run.py
+uv run python run.py
 # Runs on http://localhost:5001
 ```
 
@@ -96,7 +94,7 @@ pnpm dev
 | Aspect | MiroFish | Prime Radiant |
 |---|---|---|
 | Language | Chinese UI + backend | English throughout |
-| Frontend | Flask-served Jinja templates | Next.js 16 (App Router) |
+| Frontend | Vue | Next.js 16 (App Router) |
 | Backend | Flask (Chinese) | Flask (English, refactored) |
 | Status | Stable v0.1 | Active development |
 

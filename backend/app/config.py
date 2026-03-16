@@ -6,9 +6,9 @@ Loads all config from the .env file in the project root directory
 import os
 from dotenv import load_dotenv
 
-# Load .env from the backend directory
-# Path: backend/.env (relative to backend/app/config.py)
-project_root_env = os.path.join(os.path.dirname(__file__), '../.env')
+# Load .env from the project root directory
+# Path: <project_root>/.env (two levels up from backend/app/config.py)
+project_root_env = os.path.join(os.path.dirname(__file__), '../../.env')
 
 if os.path.exists(project_root_env):
     load_dotenv(project_root_env, override=True)
