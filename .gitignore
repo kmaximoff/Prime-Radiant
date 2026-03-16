@@ -1,0 +1,116 @@
+# =============================================================================
+# Prime Radiant — root .gitignore
+# Covers: Next.js frontend + Python/Flask backend
+# =============================================================================
+
+# ── Environment & secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# ── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ── Editor / IDE ─────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# FRONTEND (Next.js / Node)
+# =============================================================================
+
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.cache/
+frontend/coverage/
+frontend/.vercel/
+frontend/.pnp
+frontend/.pnp.*
+frontend/.yarn/*
+!frontend/.yarn/patches
+!frontend/.yarn/plugins
+!frontend/.yarn/releases
+!frontend/.yarn/versions
+
+# TypeScript build artifacts
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Debug logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# Certificates
+frontend/*.pem
+
+# =============================================================================
+# BACKEND (Python / Flask)
+# =============================================================================
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+backend/env/
+backend/.env/
+
+# Python bytecode
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/*.pyd
+**/*.pyc
+
+# Distribution / packaging
+backend/dist/
+backend/build/
+backend/*.egg-info/
+backend/.eggs/
+
+# Testing & coverage
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.tox/
+backend/.mypy_cache/
+backend/.ruff_cache/
+
+# Uploads / user data
+backend/uploads/
+backend/logs/
+
+# uv
+backend/.python-version
+
+# =============================================================================
+# Miscellaneous
+# =============================================================================
+
+# Compiled binaries
+*.so
+*.dylib
+*.dll
+
+# Archives
+*.tar.gz
+*.zip
+*.rar
+
+# Lock files — keep these (they're committed by convention)
+# frontend/pnpm-lock.yaml  ← committed
+# frontend/package-lock.json  ← committed
+# backend/uv.lock  ← committed
