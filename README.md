@@ -102,14 +102,10 @@ pnpm dev
 
 ## Roadmap
 
-Prime Radiant will eventually diverge further with:
+Prime Radiant is diverging significantly from MiroFish:
 
-- [ ] Authentication and multi-user support
-- [ ] Project persistence and history UI
-- [ ] Real-time simulation streaming
-- [ ] Custom agent persona editor
-- [ ] Alternative simulation backends beyond OASIS
-- [ ] Self-hosted LLM support
+- [ ] Replace Zep Cloud with an embedded graph database for RAG (no external dependency)
+- [ ] Rewrite backend in a full-stack TypeScript framework (e.g. Next.js API routes or a Node-native server) to eliminate the Python service
 
 ---
 
